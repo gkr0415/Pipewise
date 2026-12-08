@@ -1,0 +1,51 @@
+{
+  "milestones": [
+    { "key": "M0", "title": "M0: Foundations", "description": "Solution skeleton, local environment, repo CI, LLM benchmark on RX 7800 XT, dataset verification, literature review." },
+    { "key": "M1", "title": "M1: Data foundation", "description": "Canonical data model, GitHub connector (PAT), test report and metrics ingestion, metrics collector action, simulator, testbed repos, first UI screens." },
+    { "key": "M2", "title": "M2: Flaky test detection", "description": "Flaky test heuristics, Bayesian score, ML classifier, prioritization, Flaky tests tab, RQ3 evaluation." },
+    { "key": "M3", "title": "M3: Failure analysis and prediction", "description": "Drain log parsing, key-line extraction, root-cause classification, similar failures, failure-risk prediction, Failures tab, RQ1 and RQ2 evaluation." },
+    { "key": "M4", "title": "M4: Pipeline and resource optimization", "description": "Critical path, optimization rules, test sharding, runner sizing, what-if simulator, Optimization tab, RQ4 evaluation." },
+    { "key": "M5", "title": "M5: AI remediation layer", "description": "Local Qwen via Ollama: evidence packs, prompts, validated fix proposals, Explain and propose fix UI, RQ5 evaluation." },
+    { "key": "M6", "title": "M6: Integration and hardening", "description": "Overview tab, Evaluation page, end-to-end tests, performance, security, documentation, fresh-machine demo." },
+    { "key": "M7", "title": "M7: Evaluation and thesis", "description": "Reproducible experiment runner, frozen data and models, results tables and figures, threats to validity, defense demo." }
+  ],
+  "labels": [
+    { "name": "type:feature",    "color": "1d76db", "description": "New functionality" },
+    { "name": "type:task",       "color": "5319e7", "description": "Setup or engineering task" },
+    { "name": "type:research",   "color": "c5def5", "description": "Investigation or literature work" },
+    { "name": "type:experiment", "color": "fbca04", "description": "Evaluation experiment for the thesis" },
+    { "name": "type:docs",       "color": "0075ca", "description": "Documentation" },
+    { "name": "type:test",       "color": "bfd4f2", "description": "Automated tests" },
+
+    { "name": "area:devops",              "color": "c2e0c6", "description": "Build, CI, Docker, tooling" },
+    { "name": "area:domain",              "color": "c2e0c6", "description": "Canonical data model" },
+    { "name": "area:persistence",         "color": "c2e0c6", "description": "Database, EF Core" },
+    { "name": "area:ingestion",           "color": "c2e0c6", "description": "Sync, parsing, normalization" },
+    { "name": "area:connector-github",    "color": "c2e0c6", "description": "GitHub Actions connector" },
+    { "name": "area:simulator",           "color": "c2e0c6", "description": "Synthetic CI simulator" },
+    { "name": "area:datasets",            "color": "c2e0c6", "description": "Public dataset importers" },
+    { "name": "area:collector",           "color": "c2e0c6", "description": "ci-metrics-collector action" },
+    { "name": "area:testbed",             "color": "c2e0c6", "description": "Testbed repositories" },
+    { "name": "area:analysis-core",       "color": "c2e0c6", "description": "Finding model, analyzer pipeline" },
+    { "name": "area:module-failures",     "color": "c2e0c6", "description": "M1 failure analysis and prediction" },
+    { "name": "area:module-flaky",        "color": "c2e0c6", "description": "M2 flaky test detection" },
+    { "name": "area:module-optimization", "color": "c2e0c6", "description": "M3 pipeline and resource optimization" },
+    { "name": "area:ai",                  "color": "c2e0c6", "description": "LLM remediation layer" },
+    { "name": "area:api",                 "color": "c2e0c6", "description": "ASP.NET Core API" },
+    { "name": "area:frontend",            "color": "c2e0c6", "description": "React web app" },
+    { "name": "area:evaluation",          "color": "c2e0c6", "description": "Evaluation harness and experiments" },
+    { "name": "area:security",            "color": "c2e0c6", "description": "Secrets, tokens, hardening" },
+
+    { "name": "priority:p0", "color": "b60205", "description": "Must have for the MVP" },
+    { "name": "priority:p1", "color": "d93f0b", "description": "Should have" },
+    { "name": "priority:p2", "color": "fef2c0", "description": "Stretch goal" },
+
+    { "name": "rq:rq1", "color": "d4c5f9", "description": "RQ1 root-cause classification" },
+    { "name": "rq:rq2", "color": "d4c5f9", "description": "RQ2 failure prediction" },
+    { "name": "rq:rq3", "color": "d4c5f9", "description": "RQ3 flaky test detection" },
+    { "name": "rq:rq4", "color": "d4c5f9", "description": "RQ4 pipeline optimization" },
+    { "name": "rq:rq5", "color": "d4c5f9", "description": "RQ5 LLM remediation" },
+
+    { "name": "thesis", "color": "7057ff", "description": "Produces material for the thesis text" }
+  ]
+}
