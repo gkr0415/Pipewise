@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/Pipewise.Modules.Failures/Pipewise.Modules.Failures.csproj" />
+  </ItemGroup>
+
+</Project>

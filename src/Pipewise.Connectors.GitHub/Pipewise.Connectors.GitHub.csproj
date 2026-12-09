@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="../Pipewise.Abstractions/Pipewise.Abstractions.csproj" />
+    <ProjectReference Include="../Pipewise.Domain/Pipewise.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
