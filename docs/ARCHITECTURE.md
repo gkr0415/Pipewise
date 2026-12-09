@@ -47,7 +47,7 @@ Engineering contribution: the extensible platform itself (architecture, canonica
 | Concern | Choice | ADR |
 |---|---|---|
 | Backend runtime | .NET 10 (LTS), C# | [002](adr/002-backend-stack.md) |
-| API | ASP.NET Core Minimal APIs + OpenAPI | 002 |
+| API | ASP.NET Core controllers (thin) + module services + OpenAPI | 002 |
 | Background work | .NET Hosted Services (Hangfire optional) | [010](adr/010-batch-processing.md) |
 | Persistence | PostgreSQL + EF Core (TimescaleDB optional for samples) | [004](adr/004-persistence.md) |
 | ML | ML.NET (LightGBM/FastTree, SDCA, logistic regression, TF-IDF, PFI, feature contributions) | [009](adr/009-mlnet-only.md) |
