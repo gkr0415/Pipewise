@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/Pipewise.Connectors.GitHub/Pipewise.Connectors.GitHub.csproj" />
+  </ItemGroup>
+
+</Project>

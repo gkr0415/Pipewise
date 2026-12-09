@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/Pipewise.Connectors.Simulator/Pipewise.Connectors.Simulator.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Pipewise.Domain/Pipewise.Domain.csproj" />
+    <ProjectReference Include="../Pipewise.Abstractions/Pipewise.Abstractions.csproj" />
+    <ProjectReference Include="../Pipewise.Infrastructure/Pipewise.Infrastructure.csproj" />
+    <ProjectReference Include="../Pipewise.Connectors.Simulator/Pipewise.Connectors.Simulator.csproj" />
+    <ProjectReference Include="../Pipewise.Modules.Failures/Pipewise.Modules.Failures.csproj" />
+    <ProjectReference Include="../Pipewise.Modules.Flaky/Pipewise.Modules.Flaky.csproj" />
+    <ProjectReference Include="../Pipewise.Modules.Optimization/Pipewise.Modules.Optimization.csproj" />
+    <ProjectReference Include="../Pipewise.AI/Pipewise.AI.csproj" />
+  </ItemGroup>
+
+</Project>
