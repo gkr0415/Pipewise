@@ -11,6 +11,22 @@ Pipewise connects to GitHub Actions, ingests pipeline history and provides:
 
 > Status: planning complete, implementation starting (milestone M0).
 
+## Running locally
+
+Prerequisites: .NET 10 SDK, Node.js 22+.
+
+```powershell
+dotnet run --project src/Pipewise.Api --launch-profile http
+```
+
+```powershell
+cd web; npm install; npm run dev
+```
+
+Open http://localhost:5173. The web app proxies `/api` calls to the API on http://localhost:5084 (configurable in `web/.env`, see `web/.env.example`).
+
+Frontend scripts (in `web/`): `npm run dev`, `npm run build`, `npm run lint`, `npm test`, `npm run format`.
+
 ## Documentation
 
 - [Architecture and implementation plan](docs/ARCHITECTURE.md)
